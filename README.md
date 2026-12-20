@@ -1,3 +1,5 @@
+# Deployed Link : > https://34.100.143.167.sslip.io
+
 # Pack Artwork Checker & Version Tracker
 
 Automated packaging compliance checker and 5-stage human approval tracker built with **FastAPI**, **SQLite (WAL + hash-chained audit log)**, **RapidOCR + OpenCV**, and **React + TypeScript + Tailwind CSS**.
