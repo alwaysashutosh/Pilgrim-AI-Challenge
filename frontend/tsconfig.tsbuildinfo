@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/artworkcanvas.tsx","./src/components/uploadmodal.tsx","./src/components/versioncompareandaudit.tsx","./src/components/workflowstepper.tsx"],"version":"5.9.3"}
