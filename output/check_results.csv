@@ -1,0 +1,20 @@
+artwork,error_type,detail
+A01,NONE,[Rules 1.1-3.3] No compliance issues found
+A02,MRP_MISMATCH,[Rule 1.3] BACK panel MRP '499' does not match product master '449'
+A03,MISSING_NET_QUANTITY,[Rule 1.2] Mandatory Net Quantity ('30 ml') is missing from the artwork
+A04,FORBIDDEN_MEDICAL_CLAIM,[Rule 3.2] FRONT panel contains forbidden medical/therapeutic claim word(s) (cure/cures) in: '·Cureshair fall in2weeks'
+A04,FORBIDDEN_ABSOLUTE_CLAIM,"[Rule 3.3] FRONT panel contains forbidden absolute/guarantee word(s) (100%, guaranteed) in: '·100%guaranteedresults'"
+A05,MISSING_INGREDIENT,[Rule 1.11] Missing ingredient(s) from master list on BACK panel: Ascorbyl Glucoside
+A06,MISSING_BATCH_NUMBER,[Rule 1.5] Mandatory Batch number ('Batch No.') is missing on BACK panel
+A06,MISSING_EXPIRY_DATE,[Rule 1.7] Mandatory Expiry ('Use before' or 'Expiry' with month and year) is missing on BACK panel
+A07,SPELLING_ERROR,[Rule 2.2] FRONT panel product name '10% Niacinamde Face Serum' has a spelling error (expected '10% Niacinamide Face Serum')
+A07,SPELLING_ERROR,[Rule 2.2] BACK panel section heading 'DIRECTONS' is misspelled (expected 'DIRECTIONS')
+A07,SPELLING_ERROR,[Rule 2.2] Ingredient 'Niacinamde' on BACK panel is misspelled (expected 'Niacinamide')
+A08,NONE,[Rules 1.1-3.3] No compliance issues found
+A09,INVALID_NET_QUANTITY_UNIT,"[Rule 1.2] Net quantity unit mismatch on FRONT, BACK panel(s): found '200 g', expected '200 ml'"
+A10,MISSING_MANUFACTURER_DETAILS,[Rule 1.8] Mandatory Manufacturer name and full address (with PIN code) are missing on BACK panel
+A10,MISSING_MFG_LICENCE,[Rule 1.9] Mandatory Manufacturing licence number is missing on BACK panel
+A10,MISSING_CUSTOMER_CARE,[Rule 1.10] Mandatory Customer care details (email or phone) are missing on BACK panel
+A11,MISSING_TAX_INCLUSIVE_TEXT,[Rule 1.4] 'Inclusive of all taxes' text is missing next to MRP on BACK panel
+A11,FONT_SIZE_VIOLATION,[Rule 2.1] BACK panel MRP text height (5.0px) is smaller than ingredient list text height (13.0px)
+A12,NONE,[Rules 1.1-3.3] No compliance issues found
